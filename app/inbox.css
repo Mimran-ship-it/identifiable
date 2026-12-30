@@ -1,0 +1,176 @@
+.inboxdot {
+  background: #885cec;
+  margin-left: auto;
+}
+.alertrow {
+  min-height: 88px;
+  gap: 22px;
+}
+.alertrow .lines b {
+  font-size: 0.95rem;
+}
+.alertrow .threadlabel {
+  min-width: 205px;
+}
+.alertrow .threadlabel svg {
+  width: 16px;
+}
+.incidentGrid {
+  display: grid;
+  align-items: start;
+  grid-template-columns: minmax(0, 1.06fr) minmax(0, 1fr);
+  gap: var(--gap);
+}
+.incidentGrid .card {
+  gap: 18px;
+  padding: 22px 24px;
+}
+.incidentGrid .thread {
+  gap: 24px;
+}
+.trendgraph .values {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  margin: 12px 0 10px;
+  color: var(--muted);
+}
+.trendgraph strong {
+  font: 730 2.15rem/1.2 var(--heading);
+  letter-spacing: -0.045em;
+}
+.plot {
+  width: 100%;
+  overflow: visible;
+  height: 95px;
+  margin: 0 0 6px;
+}
+.incident .head {
+  margin: 0;
+}
+.incident h1 {
+  font-size: 1.75rem;
+}
+.chat {
+  align-items: start;
+}
+.chat p {
+  margin-top: 3px;
+  line-height: 1.6;
+  color: var(--body-ink);
+}
+.thread > .row:first-child {
+  padding-bottom: 17px;
+  border-bottom: 1px solid var(--line);
+  flex-wrap: wrap;
+}
+.thread > .row:first-child small {
+  font-size: 0.85rem;
+}
+.reply {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  border: 1px solid var(--field);
+  border-radius: 10px;
+  padding: 6px 8px 6px 14px;
+}
+.reply:focus-within {
+  border-color: var(--purple);
+}
+.reply input {
+  flex: 1;
+  outline: none;
+  border: 0;
+  background: none;
+}
+.workbox .primary,
+.workbox .secondary,
+.thread .primary {
+  height: 41px;
+}
+.incidentGrid .workbox {
+  gap: 14px;
+}
+.clearfilters {
+  order: 5;
+}
+@media (max-height: 920px) {
+  .navgroup {
+    margin-top: 17px;
+  }
+  .navgroup h4 {
+    margin-bottom: 6px;
+  }
+  .navgroup button,
+  .lower button {
+    height: 36px;
+  }
+  .profile {
+    margin-top: 8px;
+    min-height: 66px;
+  }
+}
+@media (max-height: 800px) {
+  .navgroup {
+    margin-top: 12px;
+  }
+  .navgroup h4 {
+    margin-bottom: 4px;
+  }
+  .navgroup button,
+  .lower button {
+    height: 33px;
+  }
+  .profile {
+    min-height: 57px;
+  }
+  .lower {
+    padding-top: 4px;
+  }
+  .brand {
+    min-height: 56px;
+  }
+  .workspace {
+    min-height: 42px;
+  }
+}
+@container (max-width:805px) {
+  .incidentGrid {
+    grid-template-columns: 100%;
+  }
+  .alertrow .threadlabel {
+    display: none;
+  }
+  .alertrow {
+    gap: 12px;
+  }
+  .incidentGrid .card {
+    padding: 16px;
+  }
+  .incident h1 {
+    font-size: 1.45rem;
+  }
+}
+@container (max-width:490px) {
+  .alertrow > small,
+  .alertrow > svg {
+    display: none;
+  }
+  .alertrow .lines b {
+    font-size: 0.835rem;
+  }
+  .alertrow {
+    gap: 8px;
+  }
+  .incident .head {
+    gap: 6px;
+  }
+  .trendgraph .split {
+    flex-wrap: wrap;
+    gap: 7px;
+  }
+  .workbox .row {
+    flex-wrap: wrap;
+  }
+}

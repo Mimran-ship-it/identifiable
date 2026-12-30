@@ -1,0 +1,107 @@
+1
+00:00:00,430 --> 00:00:01,880
+It’s 9:02.
+
+2
+00:00:01,960 --> 00:00:04,740
+28 out of every 100 checkouts are failing.
+
+3
+00:00:05,030 --> 00:00:06,920
+Support flags it in Slack.
+
+4
+00:00:07,060 --> 00:00:09,040
+Engineering opens a Jira ticket.
+
+5
+00:00:09,140 --> 00:00:11,100
+Someone updates a spreadsheet.
+
+6
+00:00:11,930 --> 00:00:14,400
+Then your biggest client calls.
+
+7
+00:00:15,240 --> 00:00:16,580
+Who’s on it?
+
+8
+00:00:16,610 --> 00:00:18,760
+And can my customers pay?
+
+9
+00:00:19,530 --> 00:00:23,770
+With Identifiable, you can answer both questions in one place.
+
+10
+00:00:24,150 --> 00:00:26,860
+Open the Inbox and select the checkout alert.
+
+11
+00:00:27,110 --> 00:00:28,690
+Look at the drop.
+
+12
+00:00:29,190 --> 00:00:32,940
+From 98% to 72%.
+
+13
+00:00:34,890 --> 00:00:38,650
+Right beside it, the Slack thread tells you who’s affected.
+
+14
+00:00:39,580 --> 00:00:41,420
+Choose Create Jira ticket.
+
+15
+00:00:41,730 --> 00:00:44,670
+The report and the conversation come with it.
+
+16
+00:00:45,010 --> 00:00:47,650
+Assign it to Ethan, set the priority,
+
+17
+00:00:47,970 --> 00:00:49,780
+and create the ticket.
+
+18
+00:00:50,090 --> 00:00:52,750
+Now post the ticket number back to Slack,
+
+19
+00:00:53,180 --> 00:00:54,620
+right here.
+
+20
+00:00:56,360 --> 00:00:58,880
+Support knows who’s working on the fix.
+
+21
+00:00:59,720 --> 00:01:02,430
+Once engineering confirms the fix,
+
+22
+00:01:02,610 --> 00:01:03,980
+check the numbers again.
+
+23
+00:01:04,269 --> 00:01:08,960
+In this example, 97 out of 100 checkouts now succeed.
+
+24
+00:01:09,270 --> 00:01:10,550
+Save the result.
+
+25
+00:01:10,670 --> 00:01:14,080
+Your team can see what changed and who handled it.
+
+26
+00:01:14,910 --> 00:01:16,130
+Identifiable.
+
+27
+00:01:16,150 --> 00:01:19,850
+From the first alert to an answer you can give your client.
